@@ -1,0 +1,61 @@
+.container {
+  text-align: center;
+  padding: 40px;
+  font-family: Arial;
+}
+
+input {
+  padding: 10px;
+  margin: 10px;
+  width: 200px;
+}
+
+button {
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.gauge {
+  margin-top: 30px;
+  width: 80%;
+  height: 40px;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.segment {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+.low {
+  background-color: lightblue;
+}
+
+.normal {
+  background-color: lightgreen;
+}
+
+.elevated {
+  background-color: gold;
+}
+
+.high {
+  background-color: lightcoral;
+}
+
+.marker {
+  position: absolute;
+  top: -10px;
+  width: 4px;
+  height: 60px;
+  background: black;
+  transition: left 0.5s;
+}
